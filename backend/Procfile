@@ -1,0 +1,3 @@
+web: gunicorn --config gunicorn_config.py app:app
+release: python deploy_backend.py || true
+
